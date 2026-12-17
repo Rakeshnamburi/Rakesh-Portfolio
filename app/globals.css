@@ -2471,3 +2471,27 @@ html[data-boot] .hero-copy-col > *:nth-child(6) {
     opacity: 0.5;
   }
 }
+
+/* ───────── Pointer-following sheen on cards (desktop mouse only) ───────── */
+@media (pointer: fine) and (hover: hover) {
+  .idcard::after,
+  .ticket::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s;
+    background: radial-gradient(
+      260px circle at var(--mx, 50%) var(--my, 50%),
+      color-mix(in srgb, var(--accent) 24%, transparent),
+      transparent 65%
+    );
+    mix-blend-mode: soft-light;
+  }
+  .idcard:hover::after,
+  .ticket:hover::after {
+    opacity: 1;
+  }
+}

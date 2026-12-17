@@ -288,6 +288,14 @@ export function Fx() {
 
       const btn = target?.closest<HTMLElement>('.btn') ?? null;
       setMagnet(btn, btn ? e : undefined);
+
+      // Pointer-following light on the ID card and project tickets.
+      const card = target?.closest<HTMLElement>('.idcard, .ticket') ?? null;
+      if (card) {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${((e.clientX - r.left) / r.width) * 100}%`);
+        card.style.setProperty('--my', `${((e.clientY - r.top) / r.height) * 100}%`);
+      }
     };
 
     const onLeave = () => {
