@@ -12,7 +12,7 @@ const script: Line[] = [
   { kind: 'out', text: 'founder   SPILTON AI & Technologies' },
   { kind: 'out', text: 'studied   B.Tech CSE @ KLU · CGPA 8.99 · class of 2026' },
   { kind: 'cmd', text: 'ls ~/shipped' },
-  { kind: 'out', text: 'spilton-ai/  spilto-connections/  electroflow-ai/  retailmate/  findash/' },
+  { kind: 'out', text: 'spilton-ai/  spilto-connections/  electroflow-ai/  spilton-snake-rescue/  findash/' },
   { kind: 'cmd', text: './status --open-to' },
   { kind: 'out', text: 'early-career roles → software dev · frontend · AI applications' },
 ];

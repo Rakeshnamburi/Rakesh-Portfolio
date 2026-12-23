@@ -12,7 +12,7 @@ const artFor: Record<string, ArtKind> = {
   'spilton-ai': 'rings',
   spilto: 'wave',
   electroflow: 'dots',
-  retailmate: 'rows',
+  'spilton-snake': 'rows',
   findash: 'bars',
 };
 
