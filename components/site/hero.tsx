@@ -37,6 +37,9 @@ export function Hero() {
           </div>
           <div className="featured-links" aria-label="Featured projects">
             <span className="label">Featured</span>
+            <a href="#spilton-snake">
+              Spilton Snake Rescue <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
             <a href="#spilton-ai">
               Spilton AI <ArrowUpRight size={13} aria-hidden="true" />
             </a>
@@ -45,9 +48,6 @@ export function Hero() {
             </a>
             <a href="#electroflow">
               ElectroFlow AI <ArrowUpRight size={13} aria-hidden="true" />
-            </a>
-            <a href="#spilton-snake">
-              Spilton Snake Rescue <ArrowUpRight size={13} aria-hidden="true" />
             </a>
           </div>
         </div>

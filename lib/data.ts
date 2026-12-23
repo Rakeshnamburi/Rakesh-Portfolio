@@ -53,11 +53,38 @@ export const sectionList = [
 
 export const projects: Project[] = [
   {
+    id: 'spilton-snake',
+    featured: true,
+    name: 'Spilton Snake Rescue',
+    category: 'Cloud & systems',
+    label: 'Latest / web, mobile & API platform',
+    status: 'Live',
+    tone: '#7be0b5',
+    line: 'Saving lives. Protecting wildlife.',
+    description:
+      'A working web platform to report snake sightings and book a nearby snake catcher, with safety guidance in five languages.',
+    stack: ['Next.js', 'Expo · React Native', 'FastAPI', 'PostgreSQL · PostGIS'],
+    live: 'https://spilton-web.onrender.com/',
+    repo: 'https://github.com/Rakeshnamburi/Spilton-Snake-Catcher-',
+    role: 'Independent developer',
+    problem:
+      'People who find a snake at home need clear safety steps and a way to find a catcher who covers their area.',
+    approach:
+      'Built a web app, a mobile app, and a shared API covering sighting reports, location selection, rescuer verification, and bookings.',
+    features: [
+      'Snake sighting reports with location and optional photos',
+      'Catcher search by district and mandal, with booking',
+      'Rescuer registration with admin verification',
+      'English, Telugu, Tamil, Kannada, and Malayalam options',
+    ],
+    note: 'Not yet an active emergency rescue service. For a suspected snakebite, call 112 and go to a hospital. The site may take a moment to wake up.',
+  },
+  {
     id: 'spilton-ai',
     featured: true,
     name: 'Spilton AI',
     category: 'AI applications',
-    label: 'Latest / full-stack AI platform',
+    label: 'Independent / full-stack AI platform',
     status: 'Live',
     tone: '#8da2ff',
     line: 'General intelligence, grounded in your documents.',
@@ -77,7 +104,7 @@ export const projects: Project[] = [
       'Quick, Think, Research, and bounded Agent modes',
       'Authentication, model settings, diagnostics, and source excerpts',
     ],
-    note: 'Latest project, created in September 2026. Real Groq chat and document-grounded answers have been tested. Vision, audio, arbitrary code execution, and unbounded autonomous actions are outside the current scope.',
+    note: 'Created in September 2026. Real Groq chat and document-grounded answers have been tested. Vision, audio, arbitrary code execution, and unbounded autonomous actions are outside the current scope.',
   },
   {
     id: 'spilto',
@@ -130,33 +157,6 @@ export const projects: Project[] = [
       'Deployed application on Vercel',
     ],
     note: 'The application requires sign-in. This overview describes its public interface.',
-  },
-  {
-    id: 'spilton-snake',
-    featured: true,
-    name: 'Spilton Snake Rescue',
-    category: 'Cloud & systems',
-    label: 'Independent / web, mobile & API platform',
-    status: 'Live',
-    tone: '#7be0b5',
-    line: 'Saving lives. Protecting wildlife.',
-    description:
-      'A working web platform to report snake sightings and book a nearby snake catcher, with safety guidance in five languages.',
-    stack: ['Next.js', 'Expo · React Native', 'FastAPI', 'PostgreSQL · PostGIS'],
-    live: 'https://spilton-web.onrender.com/',
-    repo: 'https://github.com/Rakeshnamburi/Spilton-Snake-Catcher-',
-    role: 'Independent developer',
-    problem:
-      'People who find a snake at home need clear safety steps and a way to find a catcher who covers their area.',
-    approach:
-      'Built a web app, a mobile app, and a shared API covering sighting reports, location selection, rescuer verification, and bookings.',
-    features: [
-      'Snake sighting reports with location and optional photos',
-      'Catcher search by district and mandal, with booking',
-      'Rescuer registration with admin verification',
-      'English, Telugu, Tamil, Kannada, and Malayalam options',
-    ],
-    note: 'Not yet an active emergency rescue service. For a suspected snakebite, call 112 and go to a hospital. The site may take a moment to wake up.',
   },
   {
     id: 'findash',
