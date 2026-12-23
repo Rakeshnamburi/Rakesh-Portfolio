@@ -5,25 +5,18 @@ import { ArrowLeft, ArrowRight, Pause, Play } from 'lucide-react';
 import { Ext, SectionHead } from './ui';
 import { projects } from '@/lib/data';
 
-type ArtKind = 'rings' | 'wave' | 'dots' | 'rows' | 'bars';
+type ArtKind = 'rings' | 'wave' | 'dots' | 'trail' | 'bars';
 
 /** Each project gets its own animated "poster" so the reel is original artwork, not screenshots. */
 const artFor: Record<string, ArtKind> = {
   'spilton-ai': 'rings',
   spilto: 'wave',
   electroflow: 'dots',
-  'spilton-snake': 'rows',
+  'spilton-snake': 'trail',
   findash: 'bars',
 };
 
 const WAVE = [34, 58, 92, 124, 80, 52, 104, 146, 118, 70, 46, 88, 132, 96, 60, 40, 76, 112, 138, 100, 64, 90, 126, 84, 50, 72, 108, 82, 44, 68, 36, 54];
-const ROWS = [
-  { w: 250, x: 40, d: 0 },
-  { w: 190, x: 40, d: 0.25 },
-  { w: 290, x: 40, d: 0.5 },
-  { w: 150, x: 40, d: 0.75 },
-  { w: 230, x: 40, d: 1 },
-];
 const BARS = [70, 104, 86, 138, 118, 170, 150, 206];
 
 function Art({ kind }: { kind: ArtKind }) {
@@ -84,16 +77,25 @@ function Art({ kind }: { kind: ArtKind }) {
       </svg>
     );
   }
-  if (kind === 'rows') {
+  if (kind === 'trail') {
+    // A winding trail that ends at a location pin: from sighting to catcher.
     return (
       <svg className="art" viewBox="0 0 400 400" aria-hidden="true">
-        {ROWS.map((row, i) => (
-          <g key={i} className="slide" style={{ animationDelay: row.d + 's' }}>
-            <rect x={row.x} y={54 + i * 62} width={row.w} height="40" rx="10" className="line" />
-            <rect x={row.x + 12} y={66 + i * 62} width={row.w * 0.42} height="16" rx="6" className="fill faint" />
-            <circle cx={row.x + row.w - 22} cy={74 + i * 62} r="8" className="fill" />
-          </g>
-        ))}
+        <circle cx="296" cy="100" r="66" className="line faint" />
+        <g className="spin" style={{ transformOrigin: '296px 100px' }}>
+          <circle cx="296" cy="100" r="90" className="line dash" />
+        </g>
+        <path
+          className="line trend"
+          pathLength={520}
+          d="M40 340 C 130 372, 184 306, 124 268 S 108 184, 200 202 S 306 244, 296 148"
+        />
+        <path
+          className="fill"
+          fillRule="evenodd"
+          d="M296 148 C 280 126, 264 112, 264 94 a32 32 0 1 1 64 0 c 0 18 -16 32 -32 54 Z M296 82 a12 12 0 1 0 0.01 0 Z"
+        />
+        <circle cx="40" cy="340" r="9" className="fill" />
       </svg>
     );
   }
@@ -187,7 +189,7 @@ export function Reel() {
             </a>
             {p.live && (
               <Ext className="btn btn-ghost btn-sm" href={p.live}>
-                Live demo
+                Visit site
               </Ext>
             )}
           </div>

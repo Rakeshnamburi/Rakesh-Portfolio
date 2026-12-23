@@ -56,7 +56,7 @@ function Ticket({ p, index, onOpen }: { p: Project; index: number; onOpen: () =>
           </button>
           {p.live ? (
             <Ext className="btn btn-sm" href={p.live}>
-              Live demo
+              Visit site
             </Ext>
           ) : p.repo ? (
             <Ext className="btn btn-sm" href={p.repo}>
@@ -130,7 +130,7 @@ export function Work() {
               <div className="ticket-actions">
                 {project.live && (
                   <Ext className="btn btn-sm" href={project.live}>
-                    Open live demo
+                    Visit site
                   </Ext>
                 )}
                 {project.repo && (

@@ -133,15 +133,15 @@ export const projects: Project[] = [
   },
   {
     id: 'spilton-snake',
-    featured: false,
+    featured: true,
     name: 'Spilton Snake Rescue',
     category: 'Cloud & systems',
     label: 'Independent / web, mobile & API platform',
-    status: 'Live demo',
+    status: 'Live',
     tone: '#7be0b5',
     line: 'Saving lives. Protecting wildlife.',
     description:
-      'A demo platform for reporting snake sightings and booking a snake catcher, with safety guidance and support for five languages.',
+      'A working web platform to report snake sightings and book a nearby snake catcher, with safety guidance in five languages.',
     stack: ['Next.js', 'Expo · React Native', 'FastAPI', 'PostgreSQL · PostGIS'],
     live: 'https://spilton-web.onrender.com/',
     repo: 'https://github.com/Rakeshnamburi/Spilton-Snake-Catcher-',
@@ -149,14 +149,14 @@ export const projects: Project[] = [
     problem:
       'People who find a snake at home need clear safety steps and a way to find a catcher who covers their area.',
     approach:
-      'Built a web app, a mobile app, and a shared API covering sighting reports, location selection, rescuer verification, and simulated bookings.',
+      'Built a web app, a mobile app, and a shared API covering sighting reports, location selection, rescuer verification, and bookings.',
     features: [
       'Snake sighting reports with location and optional photos',
-      'Catcher discovery and simulated booking',
+      'Catcher search by district and mandal, with booking',
       'Rescuer registration with admin verification',
       'English, Telugu, Tamil, Kannada, and Malayalam options',
     ],
-    note: 'A demo platform, not an active emergency rescue service. No real rescuer is dispatched and nothing is charged. For a suspected snakebite, call 112. The demo may take a moment to wake up.',
+    note: 'Not yet an active emergency rescue service. For a suspected snakebite, call 112 and go to a hospital. The site may take a moment to wake up.',
   },
   {
     id: 'findash',

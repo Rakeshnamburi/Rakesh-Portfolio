@@ -46,6 +46,9 @@ export function Hero() {
             <a href="#electroflow">
               ElectroFlow AI <ArrowUpRight size={13} aria-hidden="true" />
             </a>
+            <a href="#spilton-snake">
+              Spilton Snake Rescue <ArrowUpRight size={13} aria-hidden="true" />
+            </a>
           </div>
         </div>
 
